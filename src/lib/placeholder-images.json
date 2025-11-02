@@ -1,3 +1,142 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "founder",
+      "description": "Founder's portrait",
+      "imageUrl": "https://images.unsplash.com/photo-1579009120139-f41119c5e2ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmb3VuZGVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMDM1NTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "founder portrait"
+    },
+    {
+      "id": "hero-1",
+      "description": "Animated founder image slide",
+      "imageUrl": "https://images.unsplash.com/photo-1518436127045-3367819540bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzYxOTU5NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "hero-2",
+      "description": "Second hero slide background",
+      "imageUrl": "https://images.unsplash.com/photo-1581783748410-2c5377ad72ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bHV4dXJ5JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYyMDI2NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury interior"
+    },
+    {
+      "id": "hero-3",
+      "description": "Third hero slide background",
+      "imageUrl": "https://images.unsplash.com/photo-1493134799591-2c9eed26201a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjE5OTU4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "project-logo-default",
+      "description": "Default project logo",
+      "imageUrl": "https://images.unsplash.com/photo-1496200186974-4293800e2c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NjIwNDM4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "project-1",
+      "description": "The Sapphire Residences",
+      "imageUrl": "https://images.unsplash.com/photo-1582647509711-c8aa8a8bda71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBidWlsZGluZ3xlbnwwfHx8fDE3NjE5OTA5NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern building"
+    },
+    {
+      "id": "project-2",
+      "description": "Emerald Gardens",
+      "imageUrl": "https://images.unsplash.com/photo-1584419485569-a830df6b0a46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnYXJkZW4lMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYyMDUzMjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garden apartment"
+    },
+    {
+      "id": "project-3",
+      "description": "Titanium Towers",
+      "imageUrl": "https://images.unsplash.com/photo-1748380868702-892bcee1f9fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGFsbCUyMHNreXNjcmFwZXJ8ZW58MHx8fHwxNzYyMDI4MDg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tall skyscraper"
+    },
+    {
+      "id": "project-4",
+      "description": "Ruby Hall",
+      "imageUrl": "https://images.unsplash.com/photo-1595688919307-3bf6c3509390?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGFzc2ljJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2MTk5OTg4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic architecture"
+    },
+    {
+      "id": "project-5",
+      "description": "The Crystal",
+      "imageUrl": "https://images.unsplash.com/photo-1690944851207-3f288c8fcd0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnbGFzcyUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2MTk5NjI5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glass building"
+    },
+    {
+      "id": "project-6",
+      "description": "Oceanview Estates",
+      "imageUrl": "https://images.unsplash.com/photo-1721369483526-62f48a00b949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiZWFjaCUyMGhvdXNlfGVufDB8fHx8MTc2MTk5MDc5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach house"
+    },
+    {
+      "id": "project-7",
+      "description": "Mountain-ridge",
+      "imageUrl": "https://images.unsplash.com/photo-1609349093648-51d2ceb5a72a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3VudGFpbiUyMGNhYmlufGVufDB8fHx8MTc2MjA1MzIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain cabin"
+    },
+    {
+      "id": "project-8",
+      "description": "Downtown Lofts",
+      "imageUrl": "https://images.unsplash.com/photo-1641985336310-12e7a01e53af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aW5kdXN0cmlhbCUyMGxvZnR8ZW58MHx8fHwxNzYyMDUzMjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial loft"
+    },
+    {
+      "id": "project-9",
+      "description": "Suburban Dreams",
+      "imageUrl": "https://images.unsplash.com/photo-1625603736199-775425d2890a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdWJ1cmJhbiUyMGhvdXNlfGVufDB8fHx8MTc2MjAxNTI1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban house"
+    },
+    {
+      "id": "project-10",
+      "description": "The Onyx",
+      "imageUrl": "https://images.unsplash.com/photo-1576456344355-eaa41dda10ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGFyayUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2MjA1MzIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark building"
+    },
+    {
+      "id": "ongoing-1",
+      "description": "Ongoing project 1",
+      "imageUrl": "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb25zdHJ1Y3Rpb24lMjBzaXRlfGVufDB8fHx8MTc2MjAxMTI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction site"
+    },
+    {
+      "id": "ongoing-2",
+      "description": "Ongoing project 2",
+      "imageUrl": "https://images.unsplash.com/photo-1721244653721-bc681b2dfd27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcmNoaXRlY3R1cmUlMjBibHVlcHJpbnR8ZW58MHx8fHwxNzYyMDQwOTc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architecture blueprint"
+    },
+    {
+      "id": "ongoing-3",
+      "description": "Ongoing project 3",
+      "imageUrl": "https://images.unsplash.com/photo-1660404867320-28b772d453f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidWlsZGluZyUyMGZyYW1lfGVufDB8fHx8MTc2MjA1MzIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building frame"
+    },
+    {
+      "id": "ongoing-4",
+      "description": "Ongoing project 4",
+      "imageUrl": "https://images.unsplash.com/photo-1674480744872-8d303a02b503?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmFuZSUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2MjA1MzIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crane building"
+    },
+    {
+      "id": "ongoing-5",
+      "description": "Ongoing project 5",
+      "imageUrl": "https://images.unsplash.com/photo-1567016376408-0226e4d0c1ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aW50ZXJpb3IlMjBkZXNpZ258ZW58MHx8fHwxNzYxOTkwMjQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interior design"
+    },
+    {
+      "id": "gallery-poster",
+      "description": "Project poster",
+      "imageUrl": "https://images.unsplash.com/photo-1600606154131-7e2f9183e60c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvamVjdCUyMHBvc3RlcnxlbnwwfHx8fDE3NjIwNTMyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "project poster"
+    },
+    {
+      "id": "gallery-layout",
+      "description": "Project layout",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654195-943615c56ac4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmbG9vciUyMHBsYW58ZW58MHx8fHwxNzYyMDM5MDkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floor plan"
+    },
+    {
+      "id": "gallery-site",
+      "description": "Project site image",
+      "imageUrl": "https://images.unsplash.com/photo-1465447142348-e9952c393450?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZXJpYWwlMjB2aWV3fGVufDB8fHx8MTc2MjA1MzIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aerial view"
+    }
+  ]
 }
