@@ -8,7 +8,7 @@ export default function OngoingProjectsMarquee() {
   const allImages = [...ongoingProjects, ...ongoingProjects]; // Duplicate for seamless loop
 
   return (
-    <section id="ongoing-projects" className="py-12 md:py-20 bg-card overflow-hidden">
+    <section id="ongoing-projects" className="py-12 md:py-20 bg-secondary overflow-hidden">
         <div className="text-center mb-12">
             <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary">
                 In the Spotlight

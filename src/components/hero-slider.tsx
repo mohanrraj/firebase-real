@@ -45,7 +45,7 @@ const heroSlides = [
     ),
   },
     {
-    image: PlaceHolderImages.find((img) => img.id === "project-5")!,
+    image: PlaceHolderImages.find((img) => img.id === "hero-4")!,
     content: (
        <AnimatedText
         baseText="Live Beyond Luxury"

@@ -14,7 +14,7 @@ const aboutPoints = [
 
 export default function AboutUsSection() {
   return (
-    <section id="about-us" className="bg-card">
+    <section id="about-us" className="bg-secondary">
       <div className="container">
         <div className="text-center mb-12">
           <h2 className="font-headline text-4xl md:text-5xl font-bold text-primary">

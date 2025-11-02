@@ -25,6 +25,12 @@
       "imageHint": "city skyline"
     },
     {
+      "id": "hero-4",
+      "description": "Fourth hero slide background",
+      "imageUrl": "https://images.unsplash.com/photo-1606932250069-62f395a08602?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYW1pbHklMjBob21lfGVufDB8fHx8MTc2MTk4Nzg0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family home"
+    },
+    {
       "id": "project-logo-default",
       "description": "Default project logo",
       "imageUrl": "https://images.unsplash.com/photo-1496200186974-4293800e2c20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NjIwNDM4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
